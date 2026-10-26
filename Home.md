@@ -1,1 +1,54 @@
-Welcome to the ourtube wiki!
+# OurTube Wiki
+
+<img src="images/web-game.jpg" alt="An OurTube game page with SteamGridDB artwork" width="100%">
+
+**OurTube** is a self-hosted, YouTube-style video site for gaming clips. Each friend runs their own server
+and hosts their own clips; the servers link up into one network with [clips.irc.so](https://clips.irc.so) as
+its hub, and Mastodon and PeerTube can follow along.
+
+## Start here
+
+| I want to… | Read |
+| --- | --- |
+| Set up a server | [Installation](Installation) |
+| Change how my server works | [Configuration](Configuration) |
+| Update, back up or move a server | [Upgrading and Backups](Upgrading-and-Backups) |
+| Link my server with my friends' | [Network](Network) |
+| Use OurTube on my phone | [Android App](Android-App) |
+| Fix something | [Troubleshooting](Troubleshooting) |
+
+## Using OurTube
+
+- [Uploading and Editing](Uploading-and-Editing): uploads, drafts, processing, the timeline editor,
+  captions and skippable parts
+- [Watching and Discovery](Watching-and-Discovery): the player, adaptive streaming, Home, search, feeds,
+  notifications, analytics and privacy
+- [Video Tools and Games](Video-Tools-and-Games): clipping, GIF and MP4 exports, looping links, compare, the
+  game catalog and SteamGridDB artwork
+- [Watch Parties](Watch-Parties): watching with friends in sync, the queue, chat and reactions
+- [Live Streaming](Live-Streaming): going live from OBS, the live chat, recordings, and turning it on
+- [Webhooks](Webhooks): telling a bot, a bridge or a chat channel when you post or go live
+- [Android App](Android-App): installing the app, servers and sign-in, uploading from your phone
+
+## Running a server
+
+- [Installation](Installation): Docker, reverse proxies, Node.js, hosting at home, GPU encoding, first run
+- [Configuration](Configuration): environment variables, every admin setting, the data folder
+- [Upgrading and Backups](Upgrading-and-Backups): updates, deploys, rollbacks, backups, moving machines
+- [Moderation and Legal](Moderation-and-Legal): roles, reports, spam, sign-up, copyright, legal background
+- [Admin CLI](Admin-CLI): every command-line command
+- [Troubleshooting](Troubleshooting): common problems and their fixes
+
+## Linking up
+
+- [Network](Network): how servers link, joining, what each server controls, running a hub
+- [Fediverse](Fediverse): Mastodon, PeerTube, following out, linked accounts, moving a channel
+
+## Contributing
+
+- [Development](Development): the code layout, tests, migrations, the job queue and releases
+- The federation design: [docs/federation.md](https://github.com/JawshTheDark/ourtube/blob/main/docs/federation.md)
+
+---
+
+<sub>Written for OurTube 1.6. The pages live in the repository under `docs/wiki/` and change with the code.</sub>
